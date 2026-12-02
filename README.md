@@ -53,9 +53,9 @@ npx dev-joke-bot --count 3
 This section is updated by `.github/workflows/update-joke.yml` on a schedule (every 12 hours, UTC).
 
 <!-- JOKE_START -->
-**Category:** Debugging
+**Category:** SQL
 
-Debugging: Being the detective in a crime movie where you are also the murderer.
+A SQL query walks into a bar, walks up to two tables and asks, 'Can I join you?'
 <!-- JOKE_END -->
 
 ## Adding jokes
